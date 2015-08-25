@@ -5,8 +5,11 @@ Next generation sequencing (NGS) has become a fast and cost-effective approach f
 Gene identification via phenotype sequencing (GIPS) computes four measurements of study effectiveness to help iterative optimization of a study protocol. The four measurements are:
 
   1.The chance of reporting true phenotype-associated genes.
+
   2.The number of random genes that are expected to meet reporting criterion.
+
   3.The significance of each reported gene to associate with phenotype.
+
   4.The significance of violating Mendelian assumption, if no gene passes reporting criterion or all reported genes are confirmed false positives.
 
 # Donwload #
