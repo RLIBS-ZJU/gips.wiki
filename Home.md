@@ -50,6 +50,6 @@ Sample specific section:
 
 # Author #
 
-Zhongxu Zhu (sxzhuxu#126.com), Han Hu, Chuanzao Mao, and Xin Chen (xinchen#zju.edu.cn)
+Zhongxu Zhu , Han Hu, Chuanzao Mao, Xin Chen (xinchen@zju.edu.cn) and Weitao Wang(wwtwin@zju.edu.cn)
 
 If you have any question or suggestion, feel free to contact us.
